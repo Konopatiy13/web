@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бета‑тест игры — Roguelike</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="hero">
+        <div class="container">
+            <h1>Vita's labyrinth</h1>
+            <p class="tagline">Каждый забег — новая история</p>
+            <a href="#features" class="btn">Узнать больше</a>
+            
+        </div>
+    </header>
+
+    <!-- Описание -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Что такое Vita's labyrinth?</h2>
+            <p>Это хардкорный классический roguelike с элементами платформера и RPG состовляющей. 
+                Исследуйте случайно генерируемые подземелья, сражайтесь с монстрами и ищите легендарные артефакты. 
+                Одна жизнь — один забег.</p>
+        </div>
+    </section>
+
+    
+
+    <!-- Кнопка для открытия окна -->
+    <button id="openModalBtn" class="btn">Подсказка</button>
+
+    <!-- Модальное окно -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Подсказка</h2>
+            <p>упал вставай упай чокопай</p>
+            <!-- Сюда можно добавить форму, текст, изображение и т. д. -->
+        </div>
+    </div>
+
+    <!-- Особенности -->
+    <section id="features" class="section bg-dark">
+    <div class="container">
+        <h2>Ключевые особенности</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Процедурная генерация</h3>
+                <p>Ни одно подземелье не повторяется дважды. Алгоритмы создают уникальные уровни для каждого забега.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Перманентная смерть</h3>
+                <p>Погибнув, вы теряете всё. Начните заново и докажите, что достойны пройти дальше.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Динамичные бои</h3>
+                <p>Тактика важнее скорости реакции. Продумывайте каждый ход — ошибка может стоить жизни.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Глубокая прогрессия</h3>
+                <p>Открывайте новых персонажей, способности и снаряжение. Каждый забег делает вас сильнее.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Не обычный сюжет</h3>
+                <p>Сюжет будет повествовать одну основную идею и параллельно развлекать игрока.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Демо -->
+    <section class="section">
+        <div class="container">
+            <h2>Игровой процесс</h2>
+            <div class="demo">
+                <img src="demo.png" alt="Скриншот игры" class="demo-img">
+                <p>Демо версия игры.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="tabs">
+        <!-- Кнопки-переключатели -->
+        <button class="tab-btn active" onclick="openTab(event, 'tab1')">Вкладка 1</button>
+        <button class="tab-btn" onclick="openTab(event, 'tab2')">Вкладка 2</button>
+        <button class="tab-btn" onclick="openTab(event, 'tab3')">Вкладка 3</button>
+        
+        <!-- Контент вкладок -->
+        <div id="tab1" class="tab-content active">
+            <h3>Постскриптум</h3>
+            <p>Игра очень хочет стать dead cells но пока что так</p>
+        </div>
+        
+        <div id="tab2" class="tab-content">
+            <h3>Цитатка</h3>
+            <p>ОООО ИЛЮХА МОНЕСИ</p>
+        </div>
+        <div id="tab3" class="tab-content">
+            <h3>Dead cells</h3>
+            <p>Игра из которой берется вдохновение
+                <a href="https://deadcells.com/" target="_blank" class="btn">Открыть в новой вкладке</a>
+            </p>
+        </div>
+       
+        </div>
+
+     <!-- Секция приглашения -->
+    <section id="invite" class="section bg-accent">
+        <div class="container">
+            <h2>Получите приглашение на бета‑тест</h2>
+            <form id="newsletter-form" class="newsletter-form">
+                <input type="email" id="email" placeholder="Ваш e‑mail" required>
+                <button type="submit">Отправить заявку</button>
+            </form>
+            <div id="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025. Все права разрешены.</p>
+            <nav>
+                <a href="#">Контакты</a>
+                <a href="#">Политика конфиденциальности</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
